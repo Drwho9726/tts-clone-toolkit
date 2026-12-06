@@ -1,0 +1,18 @@
+# 纯文字输入 → 克隆音色 TTS
+# 路径相对项目根目录；${VAR} 从环境变量读取。
+
+tts:
+  engine: "cosyvoice3"
+  model_dir: "models/Fun-CosyVoice3-0.5B-2512"
+  ref_audio: "voices/sample/ref.wav"
+  # CosyVoice3 参考文本格式：系统前缀 + <|endofprompt|> + 参考音频逐字稿
+  ref_text: "You are a helpful assistant.<|endofprompt|>希望你以后能够做的比我还好呦。"
+  fp16: true
+  stream: false             # 文件生成默认关闭流式；要低延迟首块可设 true
+  warmup: false             # 单次生成跳过预热；批量任务可设 true
+  speed: 1.0
+  text_frontend: "auto"      # auto/off；off 跳过 wetext 下载，启动更快但不做文本归一化
+  ref_max_seconds: 10.0      # 参考音频超过此时长会警告；建议 5–8s
+
+paths:
+  output_dir: "outputs"

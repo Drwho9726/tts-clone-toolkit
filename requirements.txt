@@ -1,0 +1,4 @@
+# Runtime dependencies for text-only voice cloning.
+numpy==1.26.4
+PyYAML>=6.0
+huggingface_hub>=0.23

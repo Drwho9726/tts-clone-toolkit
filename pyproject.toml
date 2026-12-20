@@ -8,13 +8,13 @@ version = "0.1.0"
 description = "Reusable text-only zero-shot voice-cloning TTS toolkit (CosyVoice3)"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "Drwho9726" }]
 keywords = ["tts", "voice-cloning", "cosyvoice", "zero-shot"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
-    "License :: OSI Approved :: MIT License",
+    "License :: Other/Proprietary License",
     "Operating System :: Microsoft :: Windows",
 ]
 dependencies = [

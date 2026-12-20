@@ -156,7 +156,7 @@ blank = TTSClone(config, backend=my_backend)
 
 - 只克隆你有权使用的声音；不要克隆公众人物、未成年人或未经同意的人声。
 - 参考音频、生成音频和文字稿不要提交到公开仓库。
-- 本仓库原创代码 MIT；CosyVoice 代码 Apache-2.0，模型权重许可见模型卡。
+- 本仓库原创代码 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）；CosyVoice 代码 Apache-2.0，模型权重许可见模型卡。
 - 详见 [docs/PRIVACY.md](docs/PRIVACY.md)、[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 已知问题
@@ -165,4 +165,4 @@ blank = TTSClone(config, backend=my_backend)
 
 ## License
 
-MIT，见 [LICENSE](LICENSE)。第三方组件不随仓库分发。
+MIT + NO CLAUDE License (MITNC-1.0)（`LicenseRef-MITNC-1.0`），见 [LICENSE](LICENSE)。第三方组件不随仓库分发。

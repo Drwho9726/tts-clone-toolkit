@@ -1,5 +1,7 @@
 # TTS Clone Toolkit
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > 这是一个可复用的 **TTS 克隆工具包 / CosyVoice3 适配层**，不是基础模型。
 
 **只输入文字，不输入实时语音。** 用 5–8 秒参考音色，让 CosyVoice3 把任意文字朗读成克隆音色的 WAV。
